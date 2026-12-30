@@ -8,3 +8,5 @@ Maintained by two people in their spare time. The main code is in `words.py` (`i
 pip install -r requirements.txt
 pytest -q
 ```
+
+![logo](docs/logo.png)
