@@ -6,4 +6,4 @@ def is_palindrome(text):
 
 def reverse_words(sentence):
     """Words of a sentence in reverse order."""
-    return " ".join(reversed(sentence.split()))
+    return " ".join(sentence.split()[::-1])
